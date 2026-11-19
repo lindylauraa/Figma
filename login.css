@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #3850BB;
+  font-family: 'Irish Grover', cursive;
+  overflow: hidden;
+}
+
+.viewport-wrapper,
+.canvas-scale {
+  width: 100%;
+  height: 100%;
+  transform: none !important;
+}
+
+.design-frame {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  background: #3850BB;
+  position: relative;
+}
+
+/* Kuning mentok atas-bawah dan nempel kiri */
+.deco-img {
+  width: 38vw;
+  max-width: 600px;
+  height: 100vh;
+  flex-shrink: 0;
+  object-fit: cover;
+  object-position: left center;
+  display: block;
+  pointer-events: none;
+}
+
+/* Judul Hello Again! */
+.form-title {
+  position: absolute;
+  left: calc(38vw + 70px);
+  top: 14vh;
+  width: min(400px, 36vw);
+  text-align: center;
+  margin: 0;
+  color: white;
+  font-size: clamp(30px, 3.2vw, 48px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+/* Label Username & Password */
+.field-label {
+  position: absolute;
+  left: calc(38vw + 70px);
+  color: white;
+  font-size: clamp(18px, 1.8vw, 26px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.label-username {
+  top: 30vh;
+}
+
+.label-password {
+  top: 46vh;
+}
+
+/* Kotak Input */
+.field-input {
+  position: absolute;
+  left: calc(38vw + 70px);
+  width: min(400px, 36vw);
+  height: clamp(38px, 5vh, 52px);
+  background: rgba(0, 0, 0, 0.30);
+  border-radius: 16px;
+  border: 3px solid #F7E594;
+  color: white;
+  font-family: 'Irish Grover', cursive;
+  font-size: clamp(14px, 1.2vw, 18px);
+  padding: 0 16px;
+  outline: none;
+}
+
+.input-username {
+  top: 34.5vh;
+}
+
+.input-password {
+  top: 50.5vh;
+}
+
+.field-input:focus {
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* Tombol Login */
+.submit-btn {
+  position: absolute;
+  left: calc(38vw + 70px + min(400px, 36vw) - 125px);
+  top: 60vh;
+  width: clamp(105px, 9.5vw, 135px);
+  height: clamp(36px, 4.6vh, 48px);
+  background: #F7E594;
+  border: none;
+  border-radius: 16px;
+  color: #3850BB;
+  font-family: 'Irish Grover', cursive;
+  font-size: clamp(16px, 1.5vw, 22px);
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  filter: brightness(0.95);
+}
+
+/* Teks Didn't have an account? Sign Up First! */
+.signup-prompt {
+  position: absolute;
+  left: calc(38vw + 70px);
+  top: 76vh;
+  width: min(400px, 36vw);
+  margin: 0;
+  text-align: center;
+  color: white;
+  font-size: clamp(13px, 1.25vw, 18px);
+  line-height: 1.4;
+}
+
+.signup-link {
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+  cursor: pointer;
+}
+
+.signup-link:hover {
+  color: #F7E594;
+}

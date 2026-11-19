@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOUTME</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Poppins:ital,wght@0,400;0,600;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="landing.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#home" class="brand">
+      <img src="assets/logo.png" alt="Logo BOUTME" class="brand-logo" />
+      <span>BOUTME</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <form class="search-box" id="searchForm">
+      <input type="text" id="searchInput" placeholder="Search" aria-label="Search" />
+      <button type="submit" class="search-btn" aria-label="Cari">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3850BB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+    </form>
+  </header>
+
+  <!-- HERO SECTION (BOUTME) -->
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h1 class="hero-title">
+          Get To Know<br />
+          About <span class="me-box">Me!</span>
+        </h1>
+        <p class="hero-desc">
+          Welcome to my little digital corner! Just a human who loves cute things, good music, and good vibes.
+        </p>
+      </div>
+
+      <div class="hero-right">
+        <div class="photo-frame">
+          <img src="assets/fotome.png" alt="Foto Profil" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 2: ABOUT ME -->
+    <section id="about" class="about-section">
+      <div class="about-card">
+        <img src="assets/filebintang.png" alt="Folder About Me" class="about-folder-img" />
+
+        <div class="about-overlay">
+          <div class="about-photo-box">
+            <img src="assets/frame foto.png" alt="Foto Lindy dan Hirono" class="about-photo" />
+          </div>
+
+          <div class="about-copy">
+            <h2 class="about-heading">ABOUT ME</h2>
+            <p class="about-text">
+              Hii!! Aku Lindy Laura Nirmala, panggil aja Lindy. Mahasiswi semester 3 di Politeknik Negeri Media Kreatif. Website ini cuma buat seru-seruan!! Terinspirasi dari trend ‘Things that makes me me’. Enjoyyy!!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: THINGS THAT I LOOVEEED -->
+    <section id="things-i-love" class="loves-section">
+      <h2 class="loves-title">THINGS THAT I LOOVEEED</h2>
+
+      <div class="loves-container">
+        <ul class="loves-list" id="lovesList">
+          <li class="love-pill" data-name="hironoo hirono">
+            <span class="love-label">HIRONOO</span>
+            <div class="love-thumb">
+              <img src="assets/hironoo.png" alt="Hirono" />
+            </div>
+          </li>
+
+          <li class="love-pill" data-name="kocheengg kucing cat">
+            <span class="love-label">KOCHEENGG</span>
+            <div class="love-thumb">
+              <img src="assets/meng.png" alt="Kucing" />
+            </div>
+          </li>
+
+          <li class="love-pill" data-name="pinkkk pink digicam">
+            <span class="love-label">PINKKK</span>
+            <div class="love-thumb">
+              <img src="assets/pink.png" alt="Pink" />
+            </div>
+          </li>
+
+          <li class="love-pill" data-name="papjii pubg">
+            <span class="love-label">PAPJII</span>
+            <div class="love-thumb">
+              <img src="assets/pubg.png" alt="PUBG" />
+            </div>
+          </li>
+        </ul>
+
+        <div class="loves-character">
+          <img src="assets/me.png" alt="Foto Lindy memegang Roti'O" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TOP FOODS -->
+    <section id="top-foods" class="foods-section">
+      <h2 class="foods-title">TOP FOODS THAT I CANNOT STOP THINKIN' ABOUT</h2>
+
+      <div class="foods-grid">
+        <article class="food-card" data-name="chicken wings kukkuta project">
+          <div class="food-img-wrap">
+            <img src="assets/kukkuta.png" alt="Chicken Wings Kukkuta Project" />
+          </div>
+          <div class="food-label">
+            <p>Chicken Wings<br />Kukkuta Project</p>
+          </div>
+        </article>
+
+        <article class="food-card" data-name="katsu teriyaki mangkatsu">
+          <div class="food-img-wrap">
+            <img src="assets/katsu.png" alt="Katsu Teriyaki Mangkatsu" />
+          </div>
+          <div class="food-label">
+            <p>Katsu Teriyaki<br />Mangkatsu</p>
+          </div>
+        </article>
+
+        <article class="food-card" data-name="ayam kremesss kremes">
+          <div class="food-img-wrap">
+            <img src="assets/ayam.png" alt="Ayam Kremesss" />
+          </div>
+          <div class="food-label">
+            <p>Ayam Kremesss</p>
+          </div>
+        </article>
+
+        <article class="food-card" data-name="ketopraaakkkk ketoprak">
+          <div class="food-img-wrap">
+            <img src="assets/ketoprak.png" alt="Ketopraaakkkk" />
+          </div>
+          <div class="food-label">
+            <p>Ketopraaakkkk</p>
+          </div>
+        </article>
+
+        <article class="food-card" data-name="mi ayaaammm mie ayam">
+          <div class="food-img-wrap">
+            <img src="assets/miayam.png" alt="Mi Ayaaammm" />
+          </div>
+          <div class="food-label">
+            <p>Mi Ayaaammm</p>
+          </div>
+        </article>
+
+        <article class="food-card" data-name="sate padang">
+          <div class="food-img-wrap">
+            <img src="assets/satpad.png" alt="Sate Padang" />
+          </div>
+          <div class="food-label">
+            <p>Sate Padang</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SONGS THAT I PLAYED RECENTLY -->
+    <section id="songs" class="songs-section">
+      <div class="songs-arc-header">
+        <h2 class="songs-title">SONGS THAT I PLAYED RECENTLY</h2>
+      </div>
+
+      <div class="songs-body">
+        <div class="vinyl-wrap" id="vinylRecord" title="Klik untuk memutar / menjeda piringan">
+          <img src="assets/pihitam.png" alt="Piringan Hitam Vinyl" class="vinyl-img" />
+        </div>
+
+        <ul class="songs-list" id="songsList">
+          <li class="song-item is-active" data-name="merry chirstmas please dont call bleachers">
+            <img src="assets/merry.png" alt="Cover Merry Chirstmas, Please Don’t Call" class="song-cover" />
+            <div class="song-meta">
+              <p class="song-name">Merry Chirstmas, Please Don’t Call</p>
+              <p class="song-artist">Bleachers</p>
+            </div>
+          </li>
+
+          <li class="song-item" data-name="kiss and tell aespa">
+            <img src="assets/kissae.png" alt="Cover Kiss & Tell" class="song-cover" />
+            <div class="song-meta">
+              <p class="song-name">Kiss & Tell</p>
+              <p class="song-artist">Aespa</p>
+            </div>
+          </li>
+
+          <li class="song-item" data-name="robbers the 1975">
+            <img src="assets/robbers.png" alt="Cover Robbers" class="song-cover" />
+            <div class="song-meta">
+              <p class="song-name">Robbers</p>
+              <p class="song-artist">The 1975</p>
+            </div>
+          </li>
+
+          <li class="song-item" data-name="the man who cant be moved the script">
+            <img src="assets/theman.png" alt="Cover The Man Who Can’t Be Moved" class="song-cover" />
+            <div class="song-meta">
+              <p class="song-name">The Man Who Can’t Be Moved</p>
+              <p class="song-artist">The Script</p>
+            </div>
+          </li>
+
+          <li class="song-item" data-name="heaven bryan adams">
+            <img src="assets/heaven.png" alt="Cover Heaven" class="song-cover" />
+            <div class="song-meta">
+              <p class="song-name">Heaven</p>
+              <p class="song-artist">Bryan Adams</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECTION 6: LET'S GET TO KNOW EACH OTHER -->
+    <section id="contact" class="contact-section">
+      <div class="contact-container">
+        <div class="contact-heading-box">
+          <h2 class="contact-title">
+            <span class="title-row">Let's Get</span>
+            <span class="title-row">To <span class="highlight-yellow">Know</span></span>
+            <span class="title-row">Each</span>
+            <span class="title-row"><span class="highlight-blue">Other!</span></span>
+          </h2>
+        </div>
+
+       <div class="social-card-wrap">
+          <img src="assets/stamp.png" alt="Bingkai Sosial Media" class="social-frame-img" />
+
+          <div class="social-links-overlay">
+            <a
+              href="https://www.instagram.com/llaurorastar"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <img src="assets/ig.png" alt="Instagram llaurorastar" class="social-icon" />
+              <span class="social-handle">llaurorastar</span>
+            </a>
+
+            <a
+              href="https://www.tiktok.com/@llaurorastar"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <img src="assets/tiktok.png" alt="TikTok llaurorastar" class="social-icon" />
+              <span class="social-handle">llaurorastar</span>
+            </a>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+  <script src="landing.js"></script>
+</body>
+</html>

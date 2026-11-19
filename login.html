@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <div class="viewport-wrapper">
+    <div class="canvas-scale" id="canvasScale">
+      <form class="design-frame" id="loginForm">
+        <img class="deco-img" src="assets/bintang 2.png" alt="Dekorasi bintang" />
+
+        <h1 class="form-title">Hello Again!</h1>
+
+        <label class="field-label label-username" for="username">Username</label>
+        <input class="field-input input-username" id="username" name="username" type="text" required />
+
+        <label class="field-label label-password" for="password">Password</label>
+        <input class="field-input input-password" id="password" name="password" type="password" required />
+
+        <button class="submit-btn" type="submit">Login</button>
+
+        <p class="signup-prompt">
+          Didn't have an account?
+          <a class="signup-link" href="register.html">Sign Up First!</a>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
