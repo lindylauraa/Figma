@@ -29,7 +29,6 @@ body {
   position: relative;
 }
 
-/* Kuning mentok atas-bawah dan nempel kiri */
 .deco-img {
   width: 38vw;
   max-width: 600px;
@@ -41,7 +40,6 @@ body {
   pointer-events: none;
 }
 
-/* Posisi & ukuran form yang proporsional */
 .field-label {
   position: absolute;
   left: calc(38vw + 70px);

@@ -29,7 +29,6 @@ body {
   position: relative;
 }
 
-/* Kuning mentok atas-bawah dan nempel kiri */
 .deco-img {
   width: 38vw;
   max-width: 600px;
@@ -41,7 +40,6 @@ body {
   pointer-events: none;
 }
 
-/* Judul Hello Again! */
 .form-title {
   position: absolute;
   left: calc(38vw + 70px);
@@ -55,7 +53,6 @@ body {
   line-height: 1.2;
 }
 
-/* Label Username & Password */
 .field-label {
   position: absolute;
   left: calc(38vw + 70px);
@@ -73,7 +70,6 @@ body {
   top: 46vh;
 }
 
-/* Kotak Input */
 .field-input {
   position: absolute;
   left: calc(38vw + 70px);
@@ -101,7 +97,6 @@ body {
   background: rgba(0, 0, 0, 0.45);
 }
 
-/* Tombol Login */
 .submit-btn {
   position: absolute;
   left: calc(38vw + 70px + min(400px, 36vw) - 125px);
@@ -121,7 +116,6 @@ body {
   filter: brightness(0.95);
 }
 
-/* Teks Didn't have an account? Sign Up First! */
 .signup-prompt {
   position: absolute;
   left: calc(38vw + 70px);
